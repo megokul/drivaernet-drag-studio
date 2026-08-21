@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DrivAerNet drag studio</title>
+    <meta name="description" content="Design a parametric car and see live Ridge, Kriging, and boosting predictions of aerodynamic drag (Cd). A DrivAerNet++ case study: when 14 numbers beat a neural net — until they didn’t." />
+    <meta property="og:title" content="DrivAerNet drag studio" />
+    <meta property="og:description" content="Live classical vs neural drag surrogates on DrivAerNet++. Move 23 design knobs; get Cd in milliseconds." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="mark">Cd</span>
+        <div>
+          <strong>DrivAerNet drag studio</strong>
+          <p>When 14 numbers beat a neural net — until they didn’t</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#studio" data-route="studio">Studio</a>
+        <a href="#gallery" data-route="gallery">Gallery</a>
+        <a href="#explore" data-route="explore">Explore</a>
+        <a href="#explainer" data-route="explainer">Explainer</a>
+      </nav>
+    </header>
+    <main id="app"></main>
+    <footer class="foot">
+      Dataset: DrivAerNet++ (Elrefaie et al.), licensed
+      <strong>CC BY-NC 4.0</strong> — non-commercial educational use.
+      Surrogates estimate CFD drag; they do not replace the physics.
+      Hosted on a burstable micro instance; this educational demo may sleep.
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+# Netlify config for deploying THIS folder (web/) as the repo root.
+# Fully static: prediction runs in the browser (frontend/src/predict.js) and the
+# former API endpoints are static JSON under /data. No backend.
+#
+# The build only runs `npm run build` — it does NOT run the Python export — so the
+# generated frontend/public/{data,meshes} must be committed to the repo (they are).
+
+[build]
+  command = "cd frontend && npm install && npm run build"
+  publish = "static"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# SPA fallback (app also uses hash routing, but this keeps deep links safe).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Meshes are content-stable (named by car id) — cache hard.
+[[headers]]
+  for = "/meshes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Model + data JSON can change on redeploy — cache modestly.
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

@@ -1,0 +1,280 @@
+{
+  "features": [
+    {
+      "name": "A_Car_Length",
+      "label": "Overall length morph",
+      "group": "Body",
+      "min": -59.9125,
+      "max": 129.84,
+      "median": 34.927
+    },
+    {
+      "name": "A_Car_Width",
+      "label": "Overall width morph",
+      "group": "Body",
+      "min": -59.8167,
+      "max": 149.714,
+      "median": 43.046
+    },
+    {
+      "name": "A_Car_Roof_Height",
+      "label": "Roof height morph",
+      "group": "Body",
+      "min": -59.9832,
+      "max": 89.9986,
+      "median": 15.1001
+    },
+    {
+      "name": "A_Car_Green_House_Angle",
+      "label": "Greenhouse angle",
+      "group": "Body",
+      "min": -199.761,
+      "max": 149.899,
+      "median": -22.6824
+    },
+    {
+      "name": "B_Ramp_Angle",
+      "label": "Rear ramp angle",
+      "group": "Rear and underbody",
+      "min": -7.98577,
+      "max": 14.9994,
+      "median": 3.46125
+    },
+    {
+      "name": "B_Diffusor_Angle",
+      "label": "Diffuser angle",
+      "group": "Rear and underbody",
+      "min": -7.983,
+      "max": 14.9672,
+      "median": 3.37511
+    },
+    {
+      "name": "B_Trunklid_Angle",
+      "label": "Trunk-lid angle",
+      "group": "Rear and underbody",
+      "min": -7.97739,
+      "max": 19.9859,
+      "median": 5.9484
+    },
+    {
+      "name": "G_Trunklid_Curvature",
+      "label": "Trunk-lid curvature",
+      "group": "Rear and underbody",
+      "min": -0.4,
+      "max": 0.8,
+      "median": 0.2
+    },
+    {
+      "name": "G_Trunklid_Length",
+      "label": "Trunk-lid length",
+      "group": "Rear and underbody",
+      "min": -39.8864,
+      "max": 39.9837,
+      "median": -0.00392713
+    },
+    {
+      "name": "D_Winscreen_Inclination",
+      "label": "Windscreen inclination",
+      "group": "Windows",
+      "min": -1.8,
+      "max": 2.5,
+      "median": 0.3
+    },
+    {
+      "name": "D_Winscreen_Length",
+      "label": "Windscreen length",
+      "group": "Windows",
+      "min": -49.9646,
+      "max": 49.879,
+      "median": 0.160939
+    },
+    {
+      "name": "D_Rear_Window_Inclination",
+      "label": "Rear-window inclination",
+      "group": "Windows",
+      "min": -1.79,
+      "max": 2.5,
+      "median": 0.35
+    },
+    {
+      "name": "D_Rear_Window_Length",
+      "label": "Rear-window length",
+      "group": "Windows",
+      "min": -94.811,
+      "max": 149.948,
+      "median": 25.839
+    },
+    {
+      "name": "H_Front_Bumper_Curvature",
+      "label": "Front-bumper curvature",
+      "group": "Front bumper",
+      "min": -0.4,
+      "max": 1.0,
+      "median": 0.3
+    },
+    {
+      "name": "H_Front_Bumper_Length",
+      "label": "Front-bumper length",
+      "group": "Front bumper",
+      "min": -24.9286,
+      "max": 59.9709,
+      "median": 17.2074
+    },
+    {
+      "name": "C_Side_Mirrors_Rotation",
+      "label": "Mirror rotation",
+      "group": "Mirrors",
+      "min": -19.9964,
+      "max": 19.9607,
+      "median": -0.0671004
+    },
+    {
+      "name": "C_Side_Mirrors_Translate_X",
+      "label": "Mirror X position",
+      "group": "Mirrors",
+      "min": -9.96959,
+      "max": 19.9708,
+      "median": 4.81673
+    },
+    {
+      "name": "C_Side_Mirrors_Translate_Z",
+      "label": "Mirror Z position",
+      "group": "Mirrors",
+      "min": -4.98489,
+      "max": 9.98946,
+      "median": 2.59004
+    },
+    {
+      "name": "F_Door_Handles_Thickness",
+      "label": "Door-handle thickness",
+      "group": "Handles and pillars",
+      "min": -19.9608,
+      "max": 29.9729,
+      "median": 4.66907
+    },
+    {
+      "name": "F_Door_Handles_X_Position",
+      "label": "Door-handle X position",
+      "group": "Handles and pillars",
+      "min": -49.9954,
+      "max": 49.9911,
+      "median": 1.26988
+    },
+    {
+      "name": "F_Door_Handles_Z_Position",
+      "label": "Door-handle Z position",
+      "group": "Handles and pillars",
+      "min": -29.9826,
+      "max": 29.99,
+      "median": 0.620405
+    },
+    {
+      "name": "E_A_B_C_Pillar_Thickness",
+      "label": "Pillar thickness",
+      "group": "Handles and pillars",
+      "min": -14.9975,
+      "max": 4.97848,
+      "median": -5.03799
+    },
+    {
+      "name": "E_Fenders_Arch_Offset",
+      "label": "Wheel-arch offset",
+      "group": "Handles and pillars",
+      "min": -24.9415,
+      "max": 54.9885,
+      "median": 14.5184
+    }
+  ],
+  "defaults": {
+    "A_Car_Length": 34.927,
+    "A_Car_Width": 43.046,
+    "A_Car_Roof_Height": 15.1001,
+    "A_Car_Green_House_Angle": -22.6824,
+    "B_Ramp_Angle": 3.46125,
+    "B_Diffusor_Angle": 3.37511,
+    "B_Trunklid_Angle": 5.9484,
+    "G_Trunklid_Curvature": 0.2,
+    "G_Trunklid_Length": -0.00392713,
+    "D_Winscreen_Inclination": 0.3,
+    "D_Winscreen_Length": 0.160939,
+    "D_Rear_Window_Inclination": 0.35,
+    "D_Rear_Window_Length": 25.839,
+    "H_Front_Bumper_Curvature": 0.3,
+    "H_Front_Bumper_Length": 17.2074,
+    "C_Side_Mirrors_Rotation": -0.0671004,
+    "C_Side_Mirrors_Translate_X": 4.81673,
+    "C_Side_Mirrors_Translate_Z": 2.59004,
+    "F_Door_Handles_Thickness": 4.66907,
+    "F_Door_Handles_X_Position": 1.26988,
+    "F_Door_Handles_Z_Position": 0.620405,
+    "E_A_B_C_Pillar_Thickness": -5.03799,
+    "E_Fenders_Arch_Offset": 14.5184
+  },
+  "gp_train_n": 500,
+  "other_train_n": 3051,
+  "pca_variance": [
+    0.05261812666492453,
+    0.05039001936430949,
+    0.050137910780117215
+  ],
+  "cd_hist": {
+    "counts": [
+      10,
+      50,
+      99,
+      185,
+      272,
+      341,
+      383,
+      397,
+      437,
+      407,
+      357,
+      292,
+      301,
+      221,
+      154,
+      127,
+      72,
+      33,
+      22,
+      5
+    ],
+    "edges": [
+      0.1998517627541528,
+      0.20584968311096344,
+      0.21184760346777406,
+      0.21784552382458472,
+      0.22384344418139535,
+      0.22984136453820597,
+      0.2358392848950166,
+      0.24183720525182723,
+      0.24783512560863785,
+      0.2538330459654485,
+      0.2598309663222591,
+      0.26582888667906973,
+      0.27182680703588036,
+      0.27782472739269104,
+      0.2838226477495016,
+      0.2898205681063123,
+      0.2958184884631229,
+      0.30181640881993355,
+      0.3078143291767442,
+      0.3138122495335548,
+      0.3198101698903654
+    ]
+  },
+  "cd_min": 0.1998517627541528,
+  "cd_max": 0.3198101698903654,
+  "dataset_n": 4165,
+  "parcoords_axes": [
+    "A_Car_Length",
+    "A_Car_Width",
+    "A_Car_Roof_Height",
+    "A_Car_Green_House_Angle",
+    "B_Ramp_Angle",
+    "B_Diffusor_Angle",
+    "B_Trunklid_Angle",
+    "H_Front_Bumper_Length"
+  ]
+}

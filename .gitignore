@@ -1,0 +1,17 @@
+# Node / build output
+node_modules/
+frontend/node_modules/
+static/
+
+# Python bits from the (optional) legacy backend
+__pycache__/
+*.pyc
+*.tar
+
+# Source models & meshes: NOT needed to build/deploy the static site.
+# The deployable copies live in frontend/public/{data,meshes} and ARE committed.
+# Regenerate those from the full project with code/export_web_client.py.
+artifacts/
+
+.DS_Store
+.env
